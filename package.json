@@ -1,0 +1,37 @@
+{
+  "name": "youtube-shorts-pipeline",
+  "version": "1.0.0",
+  "description": "YouTube Shorts video pipeline built with Remotion (1080x1920)",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx remotion studio src/index.ts",
+    "build": "npx remotion render src/index.ts MyShort out/short.mp4",
+    "render": "npx remotion render src/index.ts MyShort out/short.mp4",
+    "still": "npx remotion still src/index.ts MyShort out/still.png",
+    "generate": "node generate-script.js",
+    "voiceover": "node add-voiceover.js",
+    "make": "node make-short.js",
+    "batch": "node batch-shorts.js"
+  },
+  "keywords": [
+    "remotion",
+    "youtube-shorts",
+    "video"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.93.0",
+    "@remotion/cli": "^4.0.457",
+    "@remotion/renderer": "^4.0.457",
+    "msedge-tts": "^2.0.5",
+    "puppeteer": "^24.43.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.457"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14"
+  }
+}
